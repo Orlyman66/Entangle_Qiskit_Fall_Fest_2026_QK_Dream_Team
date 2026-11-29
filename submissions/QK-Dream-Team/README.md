@@ -14,9 +14,9 @@ Todo el código está en [`code/QuantumMadrid-Hackathon-Qiskit-Fall-Fest-2026-QK
 
 | Nombre | Rol |
 |---|---|
-| _(rellenar)_ | Capa 1 · Aplicación (MPC, réplica) |
-| _(rellenar)_ | Capa 2 · Integración (ETSI 014, AES-GCM, mTLS) |
-| _(rellenar)_ | Capa 3 · Física (BB84, Qiskit / IBM) |
+| Christian Martínez Rendon y Alberto Briceño | Capa 1 · Aplicación (MPC, réplica) |
+| Alejandro Martínez Prada y Javier Parra Paredes | Capa 2 · Integración (ETSI 014, AES-GCM, mTLS) |
+| Xoel Cid Prieto, Guillermo Orenes Miñana y Guillermo García Pérez | Capa 3 · Física (BB84, Qiskit / IBM) |
 
 ---
 
